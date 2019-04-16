@@ -1,3 +1,6 @@
+### Sample Local DB
+`youremail@yourdomain.com` / yoursecurepassword
+
 ### psql --help
 
 ```
